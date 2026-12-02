@@ -19,8 +19,9 @@ is not signed for a particular Apple account.
 
 ## Install and add game data
 
-1. Download `PeonPad-0.1.0-preview.3-unsigned.ipa` and its checksum from the
-   matching GitHub prerelease.
+1. Download the newest `PeonPad-<version>-unsigned.ipa` (currently
+   `PeonPad-0.1.1-preview.4-unsigned.ipa`) and its checksum from the
+   [releases page](https://github.com/chrissotraidis/peonpad/releases).
 2. Verify the SHA-256 checksum.
 3. Sign and install the IPA. It is not directly installable until signed.
 4. Launch PeonPad once. With no data present, it reports the expected Files
